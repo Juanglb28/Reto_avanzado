@@ -1,0 +1,24 @@
+
+Con respecto a datos categoricos como el sexo
+
+Estrategia de imputación de sexo justificada:
+Se ajusto el valor de la columna Sexo para los casos Null considerando:
+1. Cálculo del promedio de masa corporal por especie y sexo.
+2. Define una función imputar_sexo() que compara el peso del individuo con las medias de su especie.
+3. Si el peso está más cerca al promedio masculino → asigna "MALE". Si está más cerca al femenino → "FEMALE".
+
+------------------------------------------------------------------------------------------------------------
+
+No consegui valores considerados como Outliers con respecto a body_mass_g
+
+Para la Verificación de Outliers se utilizo:
+
+Rango intercuartílico
+Limite inferior=Q1−1.5×IQR
+Limite superior=Q3+1.5×IQR
+IQR=Q3−Q1
+
+Q1 (25%) 3550 G  
+Q3 (75%) 4750 G
+QR = 4750-3550 = 1200
+Q1 = 3550
